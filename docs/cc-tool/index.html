@@ -694,13 +694,14 @@
           <button type="button" id="btn-reset-all" class="danger">Reset everything</button>
         </div>
         <div class="warn-box info show" style="margin-top:0.75rem">
-          Jul–Nov 2026 are already in the ledger.
+          Jul–Dec 2026 are already in the ledger.
           Aug: T paid <strong>$400.00</strong> (A $0).
           Sep: T paid <strong>$200.00</strong>, A paid <strong>$500.00</strong>.
           Oct: T paid <strong>$200.00</strong>, A paid <strong>$1,000.00</strong>.
           Nov: T paid <strong>$450.00</strong>, A paid <strong>$2,000.00</strong>.
+          Dec: T paid <strong>$360.00</strong>, A paid <strong>$500.00</strong>.
           The July $402.41 payment cleared the balance from before the transfers and is not in the split.
-          Reset reloads this history. December stays blank until that statement arrives.
+          Reset reloads this history. January stays blank until that statement arrives.
           Interest acquired and amounts paid above are running totals.
         </div>
       </details>
@@ -716,7 +717,7 @@
     (function () {
       "use strict";
 
-      const STORAGE_KEY = "cc-split-calculator-v3";
+      const STORAGE_KEY = "cc-split-calculator-v4";
       const PROMO_APR = 0.0399;
 
       const DEFAULT_BTS = [
@@ -767,10 +768,18 @@
           payA: 2000,
           payT: 450,
         },
+        {
+          label: "Dec 2026 (stmt 12/09)",
+          dueDate: "2027-01-06",
+          interest: 85.94,
+          minPayment: 340.0,
+          payA: 500,
+          payT: 360,
+        },
       ];
 
       const NEXT_DRAFT = {
-        label: "Dec 2026 (next statement)",
+        label: "Jan 2027 (next statement)",
         dueDate: "",
         interest: null,
         minPayment: null,
@@ -1359,11 +1368,11 @@
         });
 
         $("btn-reset-all").addEventListener("click", () => {
-          if (!confirm("Reset the ledger to the Jul–Nov 2026 statements and restore the default balance transfers?")) return;
+          if (!confirm("Reset the ledger to the Jul–Dec 2026 statements and restore the default balance transfers?")) return;
           state = defaultState();
           save();
           renderAll();
-          setWarn("info", "Reset complete. Jul–Nov 2026 statement history reloaded.");
+          setWarn("info", "Reset complete. Jul–Dec 2026 statement history reloaded.");
         });
 
         $("btn-apply-month").addEventListener("click", () => {
