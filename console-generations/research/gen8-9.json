@@ -1,0 +1,415 @@
+[
+  {
+    "id": "wiiu",
+    "name": "Wii U",
+    "maker": "Nintendo",
+    "usLaunch": "2012-11-18",
+    "launchNote": "North America. Basic Set (8GB) and Deluxe Set (32GB). Japan followed on 2012-12-08.",
+    "msrpUsd": 349.99,
+    "msrpNote": "Deluxe Set launch MSRP. Basic Set launched at $299.99.",
+    "priceHighUsd": 349.99,
+    "priceHighNote": "Deluxe Set at launch. No higher official US MSRP was found.",
+    "priceLowUsd": 299.99,
+    "priceLowNote": "Basic Set at launch, and the Deluxe Set after Nintendo’s cut effective 2013-09-20 (AP). No later official US MSRP under $299.99 was opened.",
+    "gamesReleased": null,
+    "gamesNote": "No solid lifetime library count opened.",
+    "typicalNewGameUsd": 59.99,
+    "typicalNewGameNote": "Standard new major home-console price in the Wii U’s main years. A Wii U-specific SKU page was not opened. $79.99 was not a Wii U shelf price.",
+    "hardwareUnits": 13560000,
+    "hardwareNote": "13.56 million worldwide consolidated sales, life-to-date, as of 2026-09-30. Nintendo IR. Production had already ended years earlier; the published total is unchanged.",
+    "softwareUnitsSold": 103600000,
+    "softwareNote": "103.60 million game units, worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. Includes bundled and downloadable units.",
+    "topGames": [
+      {
+        "title": "Mario Kart 8",
+        "units": 8460000,
+        "note": "8.46 million worldwide consolidated sales as of 2026-03-31. Nintendo IR. Includes bundled and download copies."
+      },
+      {
+        "title": "Super Mario 3D World",
+        "units": 5890000,
+        "note": "5.89 million as of 2026-03-31. Nintendo IR."
+      },
+      {
+        "title": "New Super Mario Bros. U",
+        "units": 5820000,
+        "note": "5.82 million as of 2026-03-31. Nintendo IR."
+      }
+    ],
+    "sources": [
+      "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "https://www.nintendo.co.jp/ir/en/finance/software/wiiu.html",
+      "https://apnews.com/nintendo-cuts-price-of-wii-u-game-console-e75ab8a0febe44e78cdc63790acd368c",
+      "https://www.crunchyroll.com/news/latest/2012/9/13/nintendo-dates-and-prices-wii-u-for-north-america"
+    ]
+  },
+  {
+    "id": "ps4",
+    "name": "PlayStation 4",
+    "maker": "Sony Interactive Entertainment",
+    "usLaunch": "2013-11-15",
+    "launchNote": "United States and Canada. Sony’s launch release said a suggested retail price of USD $399.",
+    "msrpUsd": 399,
+    "msrpNote": "Launch suggested retail price stated by Sony as USD $399. Contemporary reports also give $399.99.",
+    "priceHighUsd": 499,
+    "priceHighNote": "Limited PS4 20th Anniversary Edition, official North America recommended price US$499, announced 2014-12-03 (12,300 units worldwide). PS4 Pro launched 2016-11-10 at $399.",
+    "priceLowUsd": 299,
+    "priceLowNote": "PS4 Slim 500GB at launch on 2016-09-15; the 1TB Slim later kept a $299.99 MSRP (PlayStation, April 2017). No official US MSRP under $299 was opened. Retail discounts are not counted.",
+    "gamesReleased": null,
+    "gamesNote": "Sony said over 20 games at the US/Canada launch and over 30 by the end of 2013. No solid lifetime library count was opened.",
+    "typicalNewGameUsd": 59.99,
+    "typicalNewGameNote": "Standard new AAA US price through the PS4’s main years. $69.99 arrived with the PS5/Xbox Series generation, not as the PS4-era norm. $79.99 was not a typical PS4 new-release price.",
+    "hardwareUnits": null,
+    "hardwareNote": "Official: more than 117 million worldwide sell-in as of 2022-06-30 (Sony business-data page, opened 2026-12-11). Sony’s quarterly table through FY2021 sums to 117.1 million through 2022-03-31. Sony stopped the PS4 quarterly table after that. Not an exact final integer.",
+    "softwareUnitsSold": null,
+    "softwareNote": "No final PS4-only lifetime total. Sony said 876 million PS4 games sold through worldwide as of 2018-12-31. From FY2020 Q3, Sony reports PS4 and PS5 software together: more than 1.795 billion sell-in as of 2026-09-30, including downloads, PS VR, and bundled software. That combined total is not PS4-only.",
+    "topGames": [
+      {
+        "title": "Grand Theft Auto V",
+        "units": 29520000,
+        "note": "29.52 million on Wikipedia’s PS4 list, opened 2026-12-11. Multi-platform game; this is the list’s PS4 figure, not an all-formats total. Citations were not in the extracted table. Not a Sony IR number."
+      },
+      {
+        "title": "Marvel's Spider-Man",
+        "units": 22680000,
+        "note": "22.68 million on the same Wikipedia PS4 list. Sony’s own earlier public figure was more than 9 million sold through as of 2018-11-25. The Wikipedia figure is not a current Sony shipment release."
+      },
+      {
+        "title": "God of War",
+        "units": 21020000,
+        "note": "21.02 million on the Wikipedia PS4 list for the 2018 game. Sony said more than 10 million by its May 2019 investor briefing. Later PC sales are outside this PS4 figure if the list is platform-specific; the opened page did not print the footnote."
+      }
+    ],
+    "sources": [
+      "https://sonyinteractive.com/en/our-company/business-data-sales",
+      "https://sonyinteractive.com/en/press-releases/2013/playstation4-launches-across-the-united-states-and-canada/",
+      "https://sony.mediaroom.com/2014-12-03-Sony-Computer-Entertainment-Announces-The-Playstation-4-PS4-20Th-Anniversary-Edition",
+      "https://www.upi.com/Business_News/2016/09/08/Sony-announces-new-Playstation-4-Pro-console-slimmer-base-model/3011473335137/",
+      "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games",
+      "https://web.archive.org/web/20190108090009/https://www.sie.com/en/corporate/release/2019/190108.html"
+    ]
+  },
+  {
+    "id": "xboxone",
+    "name": "Xbox One",
+    "maker": "Microsoft",
+    "usLaunch": "2013-11-22",
+    "launchNote": "United States and 12 other launch markets. Launch bundle included one controller, Kinect, and a chat headset.",
+    "msrpUsd": 499,
+    "msrpNote": "Launch price with Kinect. Often cited as $499.99.",
+    "priceHighUsd": 499,
+    "priceHighNote": "Launch Kinect bundle, and the Xbox One X at its 2017-11-07 launch ($499). No higher official US MSRP was opened.",
+    "priceLowUsd": 249,
+    "priceLowNote": "Xbox One S All-Digital Edition, announced at $249, on sale 2019-05-07 (The Verge). Kinect-less Xbox One was $399 from 2014-06-09. Xbox One S 500GB was $299. No official US MSRP under $249 was opened.",
+    "gamesReleased": null,
+    "gamesNote": "No solid lifetime library count opened.",
+    "typicalNewGameUsd": 59.99,
+    "typicalNewGameNote": "Standard new AAA US price in the Xbox One’s main years. Microsoft’s $79.99 first-party talk was in 2025, for Xbox Series-era games, not Xbox One.",
+    "hardwareUnits": 57960000,
+    "hardwareNote": "ESTIMATE, not Microsoft. VGChartz, in an article dated 2025-10-13, said the Xbox One had sold 57.96 million units lifetime. Microsoft has not published an official lifetime hardware total. No newer 2026 estimate was opened.",
+    "softwareUnitsSold": null,
+    "softwareNote": "Microsoft does not publish Xbox One game-unit shipments.",
+    "topGames": [
+      {
+        "title": null,
+        "units": null,
+        "note": "No manufacturer bestseller list was opened. Third-party rankings were incomplete or contradicted themselves, so no unit totals are given."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "Omitted rather than guessed."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "Omitted rather than guessed."
+      }
+    ],
+    "sources": [
+      "https://www.theverge.com/2013/9/4/4693134/xbox-one-release-date-november-22nd",
+      "https://www.eweek.com/pc-hardware/399-xbox-one-goes-on-sale-minus-kinect/",
+      "https://www.ign.com/wikis/xbox-one/Xbox%20One%20S%20Comparison%20Chart",
+      "https://www.theverge.com/2019/4/16/18309223/microsoft-xbox-one-s-all-digital-edition-price-release-date",
+      "https://www.vgchartz.com/article/465971/xbox-series-xs-vs-xbox-one-sales-comparison-august-2025/"
+    ]
+  },
+  {
+    "id": "3ds",
+    "name": "Nintendo 3DS family",
+    "maker": "Nintendo",
+    "usLaunch": "2011-03-27",
+    "launchNote": "Original Nintendo 3DS in the United States. Later US models include 3DS XL (2012-08-19), 2DS (2013-10-12), New 3DS XL (2015-02-13), and New 2DS XL.",
+    "msrpUsd": 249.99,
+    "msrpNote": "Original 3DS US launch price.",
+    "priceHighUsd": 249.99,
+    "priceHighNote": "Original 3DS at launch. Later family models launched lower (3DS XL and New 3DS XL at $199.99; 2DS at $129.99).",
+    "priceLowUsd": 79.99,
+    "priceLowNote": "Nintendo 2DS. Cut from $129.99 to $99.99 effective 2015-08-30, then Nintendo announced $79.99 starting 2016-05-20 (Kotaku).",
+    "gamesReleased": null,
+    "gamesNote": "No solid lifetime library count opened.",
+    "typicalNewGameUsd": 39.99,
+    "typicalNewGameNote": "Common Nintendo 3DS retail price, below the $59.99 home-console standard of the same years. A specific 3DS SKU page was not opened in this pass. $69.99 and $79.99 were not 3DS-era prices.",
+    "hardwareUnits": 75940000,
+    "hardwareNote": "75.94 million worldwide consolidated sales for the 3DS family, life-to-date, as of 2026-09-30. Official Nintendo.",
+    "softwareUnitsSold": 392310000,
+    "softwareNote": "392.31 million game units, worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. Includes bundled and downloadable units.",
+    "topGames": [
+      {
+        "title": "Mario Kart 7",
+        "units": 18990000,
+        "note": "18.99 million as of 2026-03-31. Nintendo IR."
+      },
+      {
+        "title": "Pokémon X/Pokémon Y",
+        "units": 16800000,
+        "note": "16.80 million combined as of 2026-03-31. Nintendo IR."
+      },
+      {
+        "title": "Pokémon Sun/Pokémon Moon",
+        "units": 16340000,
+        "note": "16.34 million combined as of 2026-03-31. Nintendo IR. Separate from Ultra Sun/Ultra Moon (9.28 million on the same list)."
+      }
+    ],
+    "sources": [
+      "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html",
+      "https://kotaku.com/nintendos-3ds-hits-the-u-s-on-march-27-for-249-99-5737568",
+      "https://www.theverge.com/2011/07/28/535421/nintendo-slashes-3ds-price-expected-sales",
+      "https://www.nintendo-insider.com/nintendo-2ds-price-cut-to-99-99-in-north-america/",
+      "https://kotaku.com/the-2ds-gets-a-price-cut-and-will-cost-79-99-1775973828"
+    ]
+  },
+  {
+    "id": "vita",
+    "name": "PlayStation Vita",
+    "maker": "Sony Interactive Entertainment",
+    "usLaunch": "2012-02-22",
+    "launchNote": "United States, Canada, and Latin America. Wi-Fi and 3G/Wi-Fi models. Japan had launched earlier, on 2011-12-17.",
+    "msrpUsd": 249.99,
+    "msrpNote": "Wi-Fi model launch MSRP. 3G/Wi-Fi model launched at $299.99. Sony press release.",
+    "priceHighUsd": 299.99,
+    "priceHighNote": "3G/Wi-Fi model at launch.",
+    "priceLowUsd": 199.99,
+    "priceLowNote": "Official North American MSRP from 2013-08-20 for both the Wi-Fi and 3G/Wi-Fi models, down from $249.99 and $299.99. Sony press release. No later official US MSRP under $199.99 was opened.",
+    "gamesReleased": null,
+    "gamesNote": "Sony said more than 25 titles on US day one. An August 2013 release mentioned more than 900 games on PSN in a Vita paragraph; that is not a clean Vita retail-library count. Lifetime library size left null.",
+    "typicalNewGameUsd": null,
+    "typicalNewGameNote": "No Vita game MSRP page was opened. Retail releases in this era were commonly $39.99 or $49.99, not the later $69.99 or $79.99 prices.",
+    "hardwareUnits": null,
+    "hardwareNote": "Sony’s business-data page says PlayStation Vita sales data are not disclosed. No estimate is substituted.",
+    "softwareUnitsSold": null,
+    "softwareNote": "Sony says Vita software sales are not disclosed.",
+    "topGames": [
+      {
+        "title": null,
+        "units": null,
+        "note": "No Sony Vita bestseller list exists in the company’s disclosures. Secondary rankers disagreed and were not used."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "Omitted rather than guessed."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "Omitted rather than guessed."
+      }
+    ],
+    "sources": [
+      "https://www.prnewswire.com/news-releases/the-ultimate-in-portable-gaming-arrives-with-the-launch-of-playstationvita-in-north-america-and-latin-america-140008193.html",
+      "https://sonyinteractive.com/en/press-releases/2013/playstationvita-system-now-available-for-19999-msrp-in-north-america/",
+      "https://sonyinteractive.com/en/our-company/business-data-sales"
+    ]
+  },
+  {
+    "id": "switch",
+    "name": "Nintendo Switch",
+    "maker": "Nintendo",
+    "usLaunch": "2017-03-03",
+    "launchNote": "Original Switch in the US, Japan, and other territories the same day. Family also includes Switch Lite and Switch OLED. Not Switch 2.",
+    "msrpUsd": 299.99,
+    "msrpNote": "Original Switch launch price. Switch Lite was $199.99 and OLED was $349.99 before the 2025 increase; those earlier model launch announcements were not re-opened here. The Verge recorded those as the prices immediately before 2025-08-03.",
+    "priceHighUsd": 399.99,
+    "priceHighNote": "Switch OLED after the US increase effective 2025-08-03, up from $349.99. The same change put the original Switch at $339.99 (from $299.99) and Switch Lite at $229.99 (from $199.99), as reported from Nintendo’s US store and Target. Nintendo’s own 2025-08-01 notice confirmed the increase but did not print the dollars. Nintendo’s 2026-05-07 Switch 2 notice said original Switch pricing was not changing. No later Switch 1 increase was found.",
+    "priceLowUsd": 199.99,
+    "priceLowNote": "Switch Lite official US price before 2025-08-03. After that date the lowest model in the family was the Lite at $229.99.",
+    "gamesReleased": null,
+    "gamesNote": "No solid published library size was opened.",
+    "typicalNewGameUsd": 59.99,
+    "typicalNewGameNote": "Typical for most of the Switch’s main years. Nintendo’s first stated $69.99 first-party price on the platform was The Legend of Zelda: Tears of the Kingdom (GamesIndustry.biz, 2023-02-09); Nintendo said pricing is case by case. $79.99 cited here is Mario Kart World on Switch 2, not the original Switch.",
+    "hardwareUnits": 157200000,
+    "hardwareNote": "157.20 million worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. Original, Lite, and OLED combined.",
+    "softwareUnitsSold": 1593870000,
+    "softwareNote": "1,593.87 million game units, worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. Includes bundled and download copies. Nintendo also says downloadable Nintendo Switch 2 Edition software is counted in Switch software units, while packaged Switch 2 Editions are counted as Switch 2 software.",
+    "topGames": [
+      {
+        "title": "Mario Kart 8 Deluxe",
+        "units": 72000000,
+        "note": "72.00 million as of 2026-09-30. Nintendo IR. Includes bundled and download copies. This is the Switch release, not Wii U Mario Kart 8."
+      },
+      {
+        "title": "Animal Crossing: New Horizons",
+        "units": 50630000,
+        "note": "50.63 million as of 2026-09-30. Nintendo IR."
+      },
+      {
+        "title": "Super Smash Bros. Ultimate",
+        "units": 38500000,
+        "note": "38.50 million as of 2026-09-30. Nintendo IR."
+      }
+    ],
+    "sources": [
+      "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "https://www.nintendo.co.jp/ir/en/finance/software/switch.html",
+      "https://www.gematsu.com/2017/01/nintendo-switch-launches-march-3-299",
+      "https://www.nintendo.com/us/whatsnew/nintendo-switch-pricing-update/",
+      "https://www.theverge.com/news/717610/nintendo-switch-original-price-increase",
+      "https://www.gamesindustry.biz/the-legend-of-zelda-tears-of-the-kingdom-will-cost-70",
+      "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/"
+    ]
+  },
+  {
+    "id": "ps5",
+    "name": "PlayStation 5",
+    "maker": "Sony Interactive Entertainment",
+    "usLaunch": "2020-11-12",
+    "launchNote": "United States and six other markets. Rest of world from 2020-11-19. Disc model and Digital Edition. PS5 Pro launched 2024-11-07.",
+    "msrpUsd": 499.99,
+    "msrpNote": "Disc model with Ultra HD Blu-ray at launch. Digital Edition launched at $399.99. PlayStation.Blog, 2020-09-16.",
+    "priceHighUsd": 899.99,
+    "priceHighNote": "PS5 Pro recommended retail price effective 2026-04-02. PlayStation.Blog, 2026-03-27. Path: Pro launched at $699.99 on 2024-11-07; US prices from 2025-08-21 were disc $549.99, Digital $499.99, Pro $749.99; from 2026-04-02, disc $649.99, Digital $599.99, Pro $899.99.",
+    "priceLowUsd": 399.99,
+    "priceLowNote": "Digital Edition at the November 2020 launch. That is the lowest official US price found. By 2025-08-21 the Digital Edition RRP was $499.99, described by contemporaneous reporting as a $50 increase, and from 2026-04-02 it was $599.99.",
+    "gamesReleased": null,
+    "gamesNote": "No solid lifetime library count opened.",
+    "typicalNewGameUsd": 69.99,
+    "typicalNewGameNote": "Standard new AAA US price on PS5 for most of the generation, up from the prior $59.99. Real $79.99 shelf prices: Microsoft said in May 2025 that some new first-party games would be $79.99, and Rockstar’s GTA VI Standard Edition is $79.99 on PS5 (Eurogamer, 2026-06-24; Ultimate Edition $99.99). $79.99 was not the typical price across the whole generation.",
+    "hardwareUnits": null,
+    "hardwareNote": "Official wording is more than 100 million worldwide sell-in as of 2026-11-10 (Sony business-data page). Sony’s quarterly table, summed, is 97.9 million through 2026-09-30 (FY2020 7.8, FY2021 11.5, FY2022 19.1, FY2023 20.8, FY2024 18.5, FY2025 16.0, FY2026 Q1 1.6, Q2 2.6). That 97.9 is a sum of figures rounded to 0.1 million, not a separate Sony cumulative line.",
+    "softwareUnitsSold": null,
+    "softwareNote": "Sony does not publish a PS5-only software total. PS4 and PS5 together: more than 1.795 billion sell-in as of 2026-09-30, including physical, download-only, PS VR, and bundled software.",
+    "topGames": [
+      {
+        "title": "Grand Theft Auto VI",
+        "units": 33700000,
+        "note": "NOT an official PS5 lifetime shipment. Wikipedia’s PS5 list, opened 2026-12-11, shows 33.7 million. That matches an Alinea Analytics estimate, posted 2026-11-23, of PS5 sell-through by the end of launch weekend, with 11.2 million estimated on Xbox and 44.9 million combined. Rockstar/Take-Two’s official figure is different: 32.5 million copies sold before release on all platforms, and $3.79 billion through the end of day one (2026-11-19). Sony said more than 39 million unique users had played it on PS5 as of 2026-11-22; that is players, not copies sold."
+      },
+      {
+        "title": "Marvel's Spider-Man 2",
+        "units": 17500000,
+        "note": "17.5 million on Wikipedia’s PS5 list, which flags a non-primary source. Not a Sony IR total. Eurogamer (2026-08-11), citing Alinea, later estimated 18.2 million lifetime across PS5 and PC, about 92 percent on PS5. Launched as a PS5 exclusive; PC came later."
+      },
+      {
+        "title": "God of War Ragnarök",
+        "units": 15100000,
+        "note": "15.1 million on Wikipedia’s PS5 list. The opened page did not show a footnote proving this is PS5-only. Do not treat it as a confirmed PS5-only lifetime total. IGN (2026-11-06), citing Alinea, estimated 21.6 million across PS4, PS5, and PC. The game launched on both PS4 and PS5."
+      }
+    ],
+    "sources": [
+      "https://blog.playstation.com/2020/09/16/playstation-5-launches-in-november-starting-at-399-for-ps5-digital-edition-and-499-for-ps5-with-ultra-hd-blu-ray-disc-drive/",
+      "https://blog.playstation.com/2025/08/20/playstation-5-price-changes-in-the-u-s/",
+      "https://blog.playstation.com/2026/03/27/new-price-changes-for-ps5-ps5-pro-and-playstation-portal-remote-player/",
+      "https://www.gematsu.com/2024/09/playstation-5-pro-announced-launches-november-7-for-699",
+      "https://sonyinteractive.com/en/our-company/business-data-sales",
+      "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_5_video_games",
+      "https://www.gematsu.com/2026/11/grand-theft-auto-vi-for-ps5-tops-39-million-players",
+      "https://www.gamespot.com/articles/gta-6-hit-32-5-million-copies-sold-and-almost-4-billion-on-day-one/",
+      "https://www.eurogamer.net/gta-6-prices-confirmed",
+      "https://apnews.com/article/sony-playstation-price-increase-gaming-b3e056e80192e612b74a56769683ece6"
+    ]
+  },
+  {
+    "id": "xboxseries",
+    "name": "Xbox Series X|S",
+    "maker": "Microsoft",
+    "usLaunch": "2020-11-10",
+    "launchNote": "Both models, global launch. Series X is the disc flagship. Series S is the smaller all-digital model.",
+    "msrpUsd": 499,
+    "msrpNote": "Series X estimated retail price at launch, Xbox Wire 2020-09-09. Series S launched at $299 estimated retail price. Later listings use $499.99 and $299.99.",
+    "priceHighUsd": 799.99,
+    "priceHighNote": "Series X 1TB with disc drive after the increase effective 2026-08-01. Xbox Wire (2026-06-25) announced +$150 on 1TB models and +$100 on 512GB models and the end of the 2TB model. Prior US price was $649.99 after the October 2025 increase. Pure Xbox listed the new 1TB disc price as $799.99. GameSpot reported the in-effect price as $800. A still-higher limited edition was mentioned in secondary coverage and was not verified on an official store page, so it is not used.",
+    "priceLowUsd": 299,
+    "priceLowNote": "Series S 512GB at launch. Official US increases after that: 2025-05-01 to $379.99; 2025-10-03 to $399.99; 2026-08-01 to $499.99. The 1TB Series S, Series X Digital, and disc Series X all rose as well. Lowest official price the family reached remains the launch Series S.",
+    "gamesReleased": null,
+    "gamesNote": "No solid library count opened. The generation is cross-buy with many Xbox One titles; that is not a Series-only library size.",
+    "typicalNewGameUsd": 69.99,
+    "typicalNewGameNote": "Standard new AAA US price on Series X|S for most of the generation. Microsoft said on 2025-05-01 that some new first-party games, digital and physical, would be $79.99. GTA VI Standard Edition is $79.99 on Xbox Series X|S (Eurogamer, 2026-06-24).",
+    "hardwareUnits": null,
+    "hardwareNote": "Microsoft does not publish official lifetime Series X|S hardware shipments. No estimate is used. VGChartz figures and anonymous claims were not adopted.",
+    "softwareUnitsSold": null,
+    "softwareNote": "Microsoft does not publish Series X|S game-unit shipments.",
+    "topGames": [
+      {
+        "title": "Grand Theft Auto VI",
+        "units": 11200000,
+        "note": "ESTIMATE. Alinea Analytics, 2026-11-23: about 11.2 million Xbox sell-through by the end of launch weekend, versus 33.7 million estimated on PS5. Not a Microsoft or Rockstar platform split. Not a lifetime total. Official all-platforms figure: 32.5 million copies sold before release, and $3.79 billion through the end of day one. Launched 2026-11-19 on PS5 and Xbox Series X|S only."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "No Microsoft bestseller list was opened. Further unit totals omitted."
+      },
+      {
+        "title": null,
+        "units": null,
+        "note": "Omitted rather than guessed."
+      }
+    ],
+    "sources": [
+      "https://news.xbox.com/en-us/2020/09/09/xbox-series-x-and-xbox-series-s-launching-november-10/",
+      "https://arstechnica.com/gaming/2025/05/microsoft-raises-prices-on-xbox-hardware-says-some-holiday-games-will-be-80/",
+      "https://www.purexbox.com/news/2025/09/microsoft-announces-new-price-increases-for-xbox-series-xs-in-the-us",
+      "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/",
+      "https://www.purexbox.com/news/2026/06/xbox-announces-worldwide-price-increases-for-series-xs-consoles",
+      "https://www.gamespot.com/articles/xbox-price-hikes-are-now-in-effect-worldwide/",
+      "https://www.eurogamer.net/gta-6-prices-confirmed"
+    ]
+  },
+  {
+    "id": "switch2",
+    "name": "Nintendo Switch 2",
+    "maker": "Nintendo",
+    "usLaunch": "2025-06-05",
+    "launchNote": "United States. One 256GB model at launch. A Mario Kart World bundle was also offered. Not part of the original Switch family.",
+    "msrpUsd": 449.99,
+    "msrpNote": "Launch MSRP, kept as announced on 2025-04-02 and confirmed by Nintendo of America on 2025-04-18. The Mario Kart World bundle was $499.99 and included the game.",
+    "priceHighUsd": 499.99,
+    "priceHighNote": "Official US MSRP from 2026-09-01. Nintendo of America, 2026-05-07: revised from $449.99 to $499.99 because of market conditions expected to last over the medium to long term. Same notice said original Switch pricing was not changing.",
+    "priceLowUsd": 449.99,
+    "priceLowNote": "Launch MSRP from 2025-06-05 through 2026-08-31. No cheaper Switch 2 model was found.",
+    "gamesReleased": null,
+    "gamesNote": "Nintendo has not published a library size on the pages opened. Store roundups are not a library count.",
+    "typicalNewGameUsd": 79.99,
+    "typicalNewGameNote": "Nintendo’s launch first-party prices, stated 2025-04-18: Mario Kart World $79.99 and Donkey Kong Bananza $69.99. Both were unchanged at launch. So $79.99 is a real Nintendo first-party shelf price, not the only Switch 2 price. GTA VI is not a Switch 2 game.",
+    "hardwareUnits": 26350000,
+    "hardwareNote": "26.35 million worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. First-half FY2026 (2026-04-01 to 2026-09-30) hardware sales were 6.49 million, down 37.4% year on year.",
+    "softwareUnitsSold": 73210000,
+    "softwareNote": "73.21 million Switch 2 game units, worldwide consolidated sales, life-to-date, as of 2026-09-30. Official Nintendo. Includes bundled and download copies. Packaged Switch 2 Edition software counts here; downloadable Switch 2 Editions count as Switch software instead.",
+    "topGames": [
+      {
+        "title": "Mario Kart World",
+        "units": 16480000,
+        "note": "16.48 million as of 2026-09-30. Nintendo IR. Includes copies bundled with hardware."
+      },
+      {
+        "title": "Donkey Kong Bananza",
+        "units": 5050000,
+        "note": "5.05 million as of 2026-09-30. Nintendo IR."
+      },
+      {
+        "title": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition",
+        "units": 4040000,
+        "note": "4.04 million as of 2026-09-30, listed by Nintendo for the Switch 2 Edition. Combined with the Switch version, Nintendo says 13.31 million. Pokémon Pokopia is tied at 4.04 million, and that figure excludes Japan, where Nintendo is not the publisher."
+      }
+    ],
+    "sources": [
+      "https://www.nintendo.com/us/whatsnew/nintendo-maintains-nintendo-switch-2-pricing-retail-pre-orders-to-begin-april-24-in-u-s/",
+      "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/",
+      "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+      "https://www.nintendo.co.jp/ir/en/finance/software/index.html",
+      "https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million"
+    ]
+  }
+]

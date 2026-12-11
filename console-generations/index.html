@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Generation Hall — Console generations</title>
+  <meta name="description" content="A visual index of video game consoles by generation, from the Magnavox Odyssey to Nintendo Switch 2. Open any system for its prices, library, and best-selling games.">
+  <meta name="author" content="Todor Papazov">
+  <link rel="canonical" href="https://todorpapazov.github.io/console-generations/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,560;6..72,650&family=Outfit:wght@380;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/hall.css?v=8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23171412' width='32' height='32' rx='6'/%3E%3Crect x='6' y='11' width='20' height='10' rx='2' fill='%23f3ecdf'/%3E%3Crect x='9' y='14' width='6' height='4' rx='1' fill='%23171412'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#hall">Skip to the consoles</a>
+
+  <div id="hall-view">
+    <header class="top">
+      <div class="brand">
+        <p class="eyebrow"><a class="portfolio-back" href="https://todorpapazov.github.io/#work">Todor Papazov</a></p>
+        <p class="eyebrow">A visual index</p>
+        <h1>The Generation Hall</h1>
+      </div>
+      <div class="tools">
+        <label class="search">
+          <span class="sr">Search consoles</span>
+          <input id="q" type="search" placeholder="Search a console or maker" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Console type">
+          <button type="button" class="chip is-on" data-form="all">All</button>
+          <button type="button" class="chip" data-form="home">Home</button>
+          <button type="button" class="chip" data-form="handheld">Handheld</button>
+          <button type="button" class="chip" data-form="hybrid">Hybrid</button>
+        </div>
+      </div>
+    </header>
+
+    <p class="lede">
+      Nine generations of consoles, from the Magnavox Odyssey to PlayStation 5, Xbox Series, and Switch 2.
+      Choose a system and the page opens into its dossier: the launch price, the highest and lowest official US prices, how many games were made for it, what a new game cost, how many games were sold, and the three biggest sellers.
+    </p>
+
+    <div class="layout">
+      <nav class="rail" aria-label="Generations">
+        <ol id="rail"></ol>
+      </nav>
+      <main id="hall"></main>
+    </div>
+
+    <footer class="colophon">
+      <p id="colophon-line"></p>
+      <p>
+        Prices are official United States list prices. “Average price per game” is the typical shelf price of a new game in that console’s main years. Publishers do not release a mean price of every title. Game totals are units sold, not dollars. Where a company never published a number, the dossier says so.
+      </p>
+    </footer>
+  </div>
+
+  <article id="dossier" class="dossier" hidden></article>
+
+  <script src="js/data.js"></script>
+  <script src="js/glyphs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
